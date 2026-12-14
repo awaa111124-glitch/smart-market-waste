@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMART MARKET WASTE | Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- LOADING SCREEN -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="logo">♻</div>
+            <h1>SMART MARKET WASTE</h1>
+            <p>INTELLIGENT WASTE MONITORING SYSTEM</p>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <span>INITIALIZING SYSTEM...</span>
+        </div>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">♻</div>
+                <div>
+                    <h2>SMART MARKET</h2>
+                    <span>WASTE MANAGEMENT</span>
+                </div>
+            </div>
+
+            <div class="menu-label">MAIN MENU</div>
+
+            <nav class="sidebar-menu">
+                <a href="#overview" class="menu-link active">
+                    <span>▦</span> Overview
+                </a>
+
+                <a href="#monitoring" class="menu-link">
+                    <span>◉</span> Waste Monitoring
+                </a>
+
+                <a href="#categories" class="menu-link">
+                    <span>♻</span> Waste Categories
+                </a>
+
+                <a href="#system" class="menu-link">
+                    <span>⚙</span> System Information
+                </a>
+
+                <a href="#about" class="menu-link">
+                    <span>ⓘ</span> About Project
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="eco-box">
+                    <span>♧</span>
+                    <h4>SMART ENVIRONMENT</h4>
+                    <p>Technology for a cleaner and more sustainable market.</p>
+                </div>
+                <small>© 2026 SMART MARKET WASTE</small>
+            </div>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+                <div>
+                    <p class="top-label">SMART MARKET WASTE / DASHBOARD</p>
+                    <h2>Overview</h2>
+                </div>
+
+                <div class="top-right">
+                    <span class="system-status">
+                        <i></i> System Online
+                    </span>
+
+                    <div class="admin-profile">
+                        <div class="avatar">SM</div>
+                        <div>
+                            <strong>Administrator</strong>
+                            <small>Project Monitor</small>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- OVERVIEW -->
+            <section id="overview" class="content-section">
+
+                <div class="welcome">
+                    <div>
+                        <p class="section-label">MONITORING CENTER</p>
+                        <h1>Waste Management Overview</h1>
+                        <p>Monitor kapasitas sampah pasar dalam satu dashboard.</p>
+                    </div>
+                    <span class="demo-badge">LIVE MONITORING</span>
+                </div>
+
+                <!-- SUMMARY CARDS -->
+                <div class="summary-grid">
+
+                    <div class="summary-card">
+                        <div class="card-top">
+                            <span class="card-icon green">♧</span>
+                            <span class="card-tag">ORGANIK</span>
+                        </div>
+                        <p>Organic Waste Capacity</p>
+                        <h2 id="organic-value">0%</h2>
+                        <div class="progress-track">
+                            <div id="organic-bar" class="progress-fill green-fill" style="width:0%"></div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="card-top">
+                            <span class="card-icon blue">♻</span>
+                            <span class="card-tag">ANORGANIK</span>
+                        </div>
+                        <p>Inorganic Waste Capacity</p>
+                        <h2 id="inorganic-value">0%</h2>
+                        <div class="progress-track">
+                            <div id="inorganic-bar" class="progress-fill blue-fill" style="width:0%"></div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="card-top">
+                            <span class="card-icon red">▣</span>
+                            <span class="card-tag">RESIDU</span>
+                        </div>
+                        <p>Residual Waste Capacity</p>
+                        <h2 id="residual-value">0%</h2>
+                        <div class="progress-track">
+                            <div id="residual-bar" class="progress-fill red-fill" style="width:0%"></div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- WASTE MONITORING -->
+                <section id="monitoring" class="panel">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h3>Waste Monitoring</h3>
+                            <p>Ringkasan kondisi kapasitas tempat sampah.</p>
+                        </div>
+                        <span class="demo-badge">REALTIME DATA</span>
+                    </div>
+
+                    <div class="monitor-list">
+
+                        <div class="monitor-item">
+                            <div class="monitor-info">
+                                <strong>Organik</strong>
+                                <span id="organic-monitor-value">0% Capacity</span>
+                            </div>
+                            <div class="wide-progress">
+                                <div id="organic-monitor-bar" class="green-fill" style="width:0%"></div>
+                            </div>
+                        </div>
+
+                        <div class="monitor-item">
+                            <div class="monitor-info">
+                                <strong>Anorganik</strong>
+                                <span id="inorganic-monitor-value">0% Capacity</span>
+                            </div>
+                            <div class="wide-progress">
+                                <div id="inorganic-monitor-bar" class="blue-fill" style="width:0%"></div>
+                            </div>
+                        </div>
+
+                        <div class="monitor-item">
+                            <div class="monitor-info">
+                                <strong>Residu</strong>
+                                <span id="residual-monitor-value">0% Capacity</span>
+                            </div>
+                            <div class="wide-progress">
+                                <div id="residual-monitor-bar" class="red-fill" style="width:0%"></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- LOWER GRID -->
+                <div class="lower-grid">
+
+                    <section id="categories" class="panel">
+                        <div class="panel-heading">
+                            <div>
+                                <h3>Waste Categories</h3>
+                                <p>Informasi kategori pemilahan sampah.</p>
+                            </div>
+                        </div>
+
+                        <div class="category-item">
+                            <span class="category-dot green-dot"></span>
+                            <div>
+                                <strong>Organik</strong>
+                                <small>Sisa sayuran, buah, dan makanan.</small>
+                            </div>
+                        </div>
+
+                        <div class="category-item">
+                            <span class="category-dot blue-dot"></span>
+                            <div>
+                                <strong>Anorganik</strong>
+                                <small>Plastik, kertas, dan kardus.</small>
+                            </div>
+                        </div>
+
+                        <div class="category-item">
+                            <span class="category-dot red-dot"></span>
+                            <div>
+                                <strong>Residu</strong>
+                                <small>Sampah yang tidak dapat diolah kembali.</small>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section id="system" class="panel">
+                        <div class="panel-heading">
+                            <div>
+                                <h3>System Information</h3>
+                                <p>Informasi perangkat monitoring.</p>
+                            </div>
+                        </div>
+
+                        <div class="system-row">
+                            <span>Microcontroller</span>
+                            <strong>ESP32</strong>
+                        </div>
+
+                        <div class="system-row">
+                            <span>Sensor</span>
+                            <strong>HC-SR04 × 3</strong>
+                        </div>
+
+                        <div class="system-row">
+                            <span>Connectivity</span>
+                            <strong>Wi-Fi</strong>
+                        </div>
+
+                        <div class="system-row">
+                            <span>Data Source</span>
+                            <strong>Firebase Realtime Database</strong>
+                        </div>
+                    </section>
+
+                </div>
+
+                <!-- ABOUT PROJECT -->
+                <section id="about" class="panel about-panel">
+                    <p class="section-label">ABOUT THE PROJECT</p>
+                    <h3>SMART MARKET WASTE</h3>
+                    <p>
+                        Inovasi sistem pemantauan kapasitas sampah
+                        berbasis Internet of Things (IoT) untuk
+                        mendukung pengelolaan sampah pasar yang
+                        lebih efektif, terukur, dan informatif.
+                    </p>
+                </section>
+
+                <!-- FOOTER -->
+                <footer class="dashboard-footer">
+                    <span>SMART MARKET WASTE</span>
+                    <span>Smart Technology for a Cleaner Market.</span>
+                </footer>
+
+            </section>
+
+        </main>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script type="module" src="firebase.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
